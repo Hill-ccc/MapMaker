@@ -1,0 +1,21 @@
+# Python virtual environment (สร้างใหม่ได้จาก requirements.txt)
+.venv/
+venv/
+env/
+
+# ไฟล์ cache ที่ Python สร้างเอง
+__pycache__/
+*.py[cod]
+
+# ไฟล์ชั่วคราวจาก VS Code Code Runner
+tempCodeRunnerFile.py
+
+# ไฟล์ตั้งค่า editor / ระบบ
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ไฟล์ลับ (กันไว้ก่อน)
+.env

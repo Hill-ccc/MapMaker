@@ -1,0 +1,42 @@
+{
+  "Circle": {
+    "corner": 8,
+    "ratio": 1.0,
+    "circularity": 0.8990696163090521
+  },
+  "Diamond": {
+    "corner": 4,
+    "ratio": 1.0,
+    "circularity": 0.7873948109942303
+  },
+  "Hexagon": {
+    "corner": 6,
+    "ratio": 1.0019646365422397,
+    "circularity": 0.8087739260747775
+  },
+  "Oval": {
+    "corner": 8,
+    "ratio": 1.992831541218638,
+    "circularity": 0.7569967906208667
+  },
+  "Pentagon": {
+    "corner": 5,
+    "ratio": 0.9975490196078431,
+    "circularity": 0.7852567578370592
+  },
+  "Rectangle": {
+    "corner": 4,
+    "ratio": 2.3641975308641974,
+    "circularity": 0.6557767868211116
+  },
+  "Square": {
+    "corner": 4,
+    "ratio": 1.0,
+    "circularity": 0.7853981633974483
+  },
+  "Triangle": {
+    "corner": 3,
+    "ratio": 1.0849056603773586,
+    "circularity": 0.5461881459481489
+  }
+}
