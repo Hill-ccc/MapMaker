@@ -1,42 +1,168 @@
 {
   "Circle": {
-    "corner": 8,
-    "ratio": 1.0,
-    "circularity": 0.8990696163090521
+    "Circle": {
+      "corner": 8,
+      "ratio": 1.0,
+      "circularity": 0.8990696163090521
+    }
   },
   "Diamond": {
-    "corner": 4,
-    "ratio": 1.0,
-    "circularity": 0.7873948109942303
+    "Diamond_1": {
+      "corner": 4,
+      "ratio": 1.0,
+      "circularity": 0.7873948109942303
+    },
+    "Diamond_2": {
+      "corner": 4,
+      "ratio": 2.9482758620689653,
+      "circularity": 0.40832009463312224
+    },
+    "Diamond_3": {
+      "corner": 4,
+      "ratio": 0.4126315789473684,
+      "circularity": 0.47008501849562795
+    },
+    "Diamond_4": {
+      "corner": 4,
+      "ratio": 0.7095890410958904,
+      "circularity": 0.5318180996959821
+    },
+    "Diamond_5": {
+      "corner": 4,
+      "ratio": 0.7582089552238805,
+      "circularity": 0.5474925677422937
+    }
   },
   "Hexagon": {
-    "corner": 6,
-    "ratio": 1.0019646365422397,
-    "circularity": 0.8087739260747775
+    "Hexagon_1": {
+      "corner": 6,
+      "ratio": 1.0019646365422397,
+      "circularity": 0.8087739260747775
+    },
+    "Hexagon_2": {
+      "corner": 6,
+      "ratio": 2.138888888888889,
+      "circularity": 0.630737505845135
+    },
+    "Hexagon_3": {
+      "corner": 6,
+      "ratio": 0.5227686703096539,
+      "circularity": 0.813188309624147
+    },
+    "Hexagon_4": {
+      "corner": 6,
+      "ratio": 1.0552486187845305,
+      "circularity": 0.3558316420809212
+    },
+    "Hexagon_5": {
+      "corner": 6,
+      "ratio": 1.0929487179487178,
+      "circularity": 0.8170339126596673
+    }
   },
   "Oval": {
-    "corner": 8,
-    "ratio": 1.992831541218638,
-    "circularity": 0.7569967906208667
+    "Oval_1": {
+      "corner": 8,
+      "ratio": 1.992831541218638,
+      "circularity": 0.7569967906208667
+    },
+    "Oval_2": {
+      "corner": 8,
+      "ratio": 0.2740740740740741,
+      "circularity": 0.520334627987087
+    }
   },
   "Pentagon": {
-    "corner": 5,
-    "ratio": 0.9975490196078431,
-    "circularity": 0.7852567578370592
+    "Pentagon_1": {
+      "corner": 5,
+      "ratio": 0.9975490196078431,
+      "circularity": 0.7852567578370592
+    },
+    "Pentagon_2": {
+      "corner": 5,
+      "ratio": 0.7168674698795181,
+      "circularity": 0.7640144555619903
+    },
+    "Pentagon_3": {
+      "corner": 5,
+      "ratio": 2.458128078817734,
+      "circularity": 0.6086172209515235
+    },
+    "Pentagon_4": {
+      "corner": 5,
+      "ratio": 1.0235294117647058,
+      "circularity": 0.7792834765177937
+    },
+    "Pentagon_5": {
+      "corner": 5,
+      "ratio": 0.7233560090702947,
+      "circularity": 0.7378886176387665
+    }
   },
   "Rectangle": {
-    "corner": 4,
-    "ratio": 2.3641975308641974,
-    "circularity": 0.6557767868211116
+    "Rectangle_1": {
+      "corner": 4,
+      "ratio": 2.3641975308641974,
+      "circularity": 0.6557767868211116
+    },
+    "Rectangle_2": {
+      "corner": 4,
+      "ratio": 0.2318271119842829,
+      "circularity": 0.4780126744544332
+    },
+    "Rectangle_3": {
+      "corner": 4,
+      "ratio": 0.826865671641791,
+      "circularity": 0.5511762279593474
+    },
+    "Rectangle_4": {
+      "corner": 4,
+      "ratio": 1.9679802955665024,
+      "circularity": 0.41266237038642384
+    }
   },
   "Square": {
-    "corner": 4,
-    "ratio": 1.0,
-    "circularity": 0.7853981633974483
+    "Square_1": {
+      "corner": 4,
+      "ratio": 1.0,
+      "circularity": 0.7853981633974483
+    },
+    "Square_2": {
+      "corner": 4,
+      "ratio": 1.0,
+      "circularity": 0.6716241079499742
+    },
+    "Square_3": {
+      "corner": 4,
+      "ratio": 1.0,
+      "circularity": 0.774633673933973
+    }
   },
   "Triangle": {
-    "corner": 3,
-    "ratio": 1.0849056603773586,
-    "circularity": 0.5461881459481489
+    "Triangle_1": {
+      "corner": 3,
+      "ratio": 1.0849056603773586,
+      "circularity": 0.5461881459481489
+    },
+    "Triangle_2": {
+      "corner": 3,
+      "ratio": 0.40524193548387094,
+      "circularity": 0.3835308775685651
+    },
+    "Triangle_3": {
+      "corner": 3,
+      "ratio": 3.025,
+      "circularity": 0.40170673166150817
+    },
+    "Triangle_4": {
+      "corner": 3,
+      "ratio": 0.9250720461095101,
+      "circularity": 0.5233122452440249
+    },
+    "Triangle_5": {
+      "corner": 3,
+      "ratio": 1.164516129032258,
+      "circularity": 0.5467955799856142
+    }
   }
 }
